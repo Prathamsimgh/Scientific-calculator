@@ -66,3 +66,9 @@ The scientific calculator allows you to perform:
 - Trigonometric functions (sin, cos, tan)
 - Square roots, logarithms, and more.
 
+## Docs
+
+- [Function reference](docs/function-reference.md) — what every button does
+- [Tips & tricks](docs/tips-and-tricks.md) — expression building, powers/roots, memory, history
+- [Theme](docs/theme.md) — light/dark theme behaviour
+- [Project structure](docs/STRUCTURE.md) — how the source is organised
