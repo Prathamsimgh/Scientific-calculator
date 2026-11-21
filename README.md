@@ -56,7 +56,7 @@ To start the project locally:
    yarn dev
    ```
 
-2. Open your browser and go to `http://localhost:3000` to use the scientific calculator.
+2. Open your browser and go to the URL Vite prints in the terminal (usually `http://localhost:5173`) to use the scientific calculator.
 
 ## Usage
 
@@ -72,3 +72,4 @@ The scientific calculator allows you to perform:
 - [Tips & tricks](docs/tips-and-tricks.md) — expression building, powers/roots, memory, history
 - [Theme](docs/theme.md) — light/dark theme behaviour
 - [Project structure](docs/STRUCTURE.md) — how the source is organised
+- [Troubleshooting](docs/troubleshooting.md) — common setup and usage problems
