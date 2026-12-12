@@ -75,3 +75,4 @@ The scientific calculator allows you to perform:
 - [Troubleshooting](docs/troubleshooting.md) — common setup and usage problems
 - [History](docs/history.md) — what the history panel records and its limits
 - [Limitations & quirks](docs/limitations.md) — what the calculator does not do (yet)
+- [Worked examples](docs/examples.md) — key-by-key examples for precedence, powers, memory and notation
