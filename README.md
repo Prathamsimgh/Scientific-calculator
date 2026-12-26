@@ -77,3 +77,4 @@ The scientific calculator allows you to perform:
 - [Limitations & quirks](docs/limitations.md) — what the calculator does not do (yet)
 - [Worked examples](docs/examples.md) — key-by-key examples for precedence, powers, memory and notation
 - [Angles](docs/angles.md) — rad/deg modes, hyperbolic keys, converting by hand
+- [Precision](docs/precision.md) — full floating-point display, exponent notation, reading long results
