@@ -78,3 +78,4 @@ The scientific calculator allows you to perform:
 - [Worked examples](docs/examples.md) — key-by-key examples for precedence, powers, memory and notation
 - [Angles](docs/angles.md) — rad/deg modes, hyperbolic keys, converting by hand
 - [Precision](docs/precision.md) — full floating-point display, exponent notation, reading long results
+- [Reset behaviour](docs/reset.md) — what `C` clears, what it leaves alone, what a reload resets
